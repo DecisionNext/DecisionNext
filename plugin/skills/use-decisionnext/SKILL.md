@@ -52,7 +52,7 @@ Readers are **buyers and sellers first**: protein, livestock, dairy and crops/gr
 ## 4. Numbers and sourcing
 
 - **Every number comes from a tool result** or named documentation. Link external sources with their date. Flag observations that look suspiciously old.
-- **Units: the series' own.** USclb = cents/lb = $/cwt. **Never $/lb.**
+- **Units: the series' own.** USclb = cents/lb = \$/cwt. **Never \$/lb.**
 - **Never mix bases silently:** align dates, frequency, units and currency before any spread or ratio; disclose negotiated vs formula and observed vs forecast differences; never invent conversions.
 - **"Unusually wide/narrow" needs history:** compare a spread or ratio with its own history over a stated reference period; report the baseline, period and sample limits. A current gap alone proves nothing.
 - **Recaps:** name the basket and the comparison dates; distinguish the largest measured move from the most decision-relevant one; a selected basket never establishes a market-wide biggest mover.
@@ -213,7 +213,7 @@ Explain "why" with `contributions`: drivers (other markets, own lags, trend, sea
 - [ ] Bold, plain takeaway first: direction, size, timing, buyer/seller meaning
 - [ ] DecisionNext named once with series, pricing type, model, forecast date
 - [ ] Every number traceable: DecisionNext data, derived (with formula), from the user, external (source and date), or assumed, and labelled that way; a "Where these numbers come from" list when the answer has more than a couple of numbers or any calculation
-- [ ] Units as the series quotes them (no $/lb)
+- [ ] Units as the series quotes them (no \$/lb)
 - [ ] Models named only by display name, described by built-to-see, no "best"/"rank 1", duplicates dropped, no averaging
 - [ ] DN data vs our read separated; hedges only where genuinely uncertain, with CS referral
 - [ ] Forecast charted in the same answer
